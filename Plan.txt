@@ -1,0 +1,9 @@
+1. Gasesc formatul pentru disertatie pe care trebuie sa il urmez.
+2. Trebuie sa imi fac un repo pentru proiect pe GitHub si sa il leg la laptop.
+3. Trebuie sa imi aleg tehnologia pe care o voi folosi. (Python) 
+4. gasesc modulele necesare in python pentru a folosi (ARIMA / SARIMAX).
+5. ? cum simulez eu printr-o retea neuronala comportamentul pietei.
+6. gasesc variabilele pe baza carora simulez si respective functia de eroare care trebuie minimizata.
+7. Imi aleg o platforma de trading, revolut, de pe care sa imi aleg esantioane pe o luna, si 
+sa antrenez atat reteaua neuronala cat si algoritmii de optimizare.
+8. odata optimizati parametrii, pot sa compar cu datele din luna urmatoare.
